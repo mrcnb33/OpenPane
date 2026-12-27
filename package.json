@@ -1,6 +1,6 @@
 {
   "name": "openpane",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "OpenPane — Login-free real-time collaborative code editor with URL sharing, live cursors, web preview, room chat, and optional local AI.",
   "scripts": {

@@ -4,7 +4,10 @@
 
 **Instant, login-free real-time collaborative code editor — create a room, share the URL, and code together.**
 
-[![Render Blueprint](https://img.shields.io/badge/Deploy-Render%20Free-46E3B7.svg?logo=render&logoColor=white)](https://render.com/deploy?repo=https://github.com/mrcnb33/OpenPane)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-openpane.onrender.com-10b981?style=for-the-badge&logo=render&logoColor=white)](https://openpane.onrender.com/)
+
+[![Deploy Status](https://img.shields.io/badge/Status-Live-10b981.svg)](https://openpane.onrender.com/)
+[![Release](https://img.shields.io/badge/Release-v1.0.1-6366f1.svg)](https://github.com/mrcnb33/OpenPane/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-818cf8.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-34d399.svg?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-19-38bdf8.svg?logo=react&logoColor=white)](https://react.dev/)
@@ -103,9 +106,11 @@ npm run dev --prefix client
 
 ---
 
-## ☁️ Free Deployment & Version Control / Rollbacks
+## ☁️ Live Deployment, Version Control & Rollbacks
 
-OpenPane is pre-configured for **Render Free Tier** via [`render.yaml`](render.yaml) (which natively supports persistent **WebSockets / Socket.IO**, unlike static/serverless hosts):
+**Live Production Instance:** https://openpane.onrender.com/ *(hosted on Render Free Tier — first request after ~15 min idle may take ~30–50s to wake)*
+
+OpenPane is deployed via [`render.yaml`](render.yaml) on **Render** (which natively supports persistent **WebSockets / Socket.IO**, unlike static/serverless hosts):
 
 1. Click the **Deploy to Render** button at the top of this README (or connect `mrcnb33/OpenPane` in [Render Dashboard](https://dashboard.render.com/) as a **Blueprint**).
 2. Render automatically runs `npm run build` and `npm start` and exposes `/api/health` for zero-downtime health checks.
